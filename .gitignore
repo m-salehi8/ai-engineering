@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.playwright-mcp/
+.perfection/
+.claude/
+old/
+source.zip
+*.log
+.env*
