@@ -460,6 +460,10 @@ export const SLIDES: SlideData[] = [
         lead: 'ساختار پیشنهادی تیم (پاد AI-Native):',
         text: 'پادهای ۳ تا ۵ نفره با سه مالک انسانی: مالک مسئله (Spec و معیار پذیرش)، مالک سیستم (معماری و مرز سرویس‌ها) و وریفایر (تست، ریویو و امنیت)؛ ایجنت‌ها لایه تولید زیر نظر این سه نقش‌اند و جونیورها از مسیر وریفیکیشن رشد می‌کنند.',
         highlight: 'مسئله + سیستم + وریفیکیشن',
+        sources: [
+          { label: 'طبقه ۱۶ (اپیزود ۲۰۵)', url: 'https://www.youtube.com/watch?v=iebOpDieh_k' },
+          { label: 'جادی در چارگون', url: 'https://www.youtube.com/watch?v=p3qmeYbKj4s' },
+        ],
       },
     ],
     speakerNotes:
