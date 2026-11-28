@@ -37,30 +37,12 @@ export function QAModeOverlay({ isOpen, onClose }: QAModeOverlayProps) {
               پرسش و پاسخ
             </h2>
 
-            <blockquote className="text-sm sm:text-base text-emerald-300/90 font-medium leading-relaxed border-r-2 border-emerald-400/60 pr-4 text-right">
-              «سرعت بدون قضاوت، تنها بدهی فنی است؛ اما قضاوتِ مسلح به هوش مصنوعی، خلق ارزش است.»
-            </blockquote>
-
-            <p className="text-slate-400 text-base leading-relaxed">
-              اولین <span className="font-code text-slate-200">MCP</span> یا{' '}
-              <span className="font-code text-slate-200">Agent Skill</span> که از همین هفته
-              می‌توانیم در ریپازیتوری تیم استانداردسازی کنیم چیست؟
+            <p className="text-xl sm:text-2xl text-emerald-200 leading-relaxed">
+              کدام تغییر کوچک را حاضریم در پایلوت به دستیار بسپاریم؟
             </p>
-
-            <div className="pt-4 border-t border-white/[0.07] grid grid-cols-1 sm:grid-cols-3 gap-6 text-right text-xs text-slate-400">
-              <div>
-                <div className="text-slate-200 font-medium mb-1">Spec-Driven</div>
-                کدام سرویس بیشترین نیاز به مشخصه‌نویسی دارد؟
-              </div>
-              <div>
-                <div className="text-slate-200 font-medium mb-1">Guardrails</div>
-                کدام گیت امنیتی در CI ما خالی است؟
-              </div>
-              <div>
-                <div className="text-slate-200 font-medium mb-1">Product Engineer</div>
-                چطور مالکیت خروجی را در اسپرینت پیاده کنیم؟
-              </div>
-            </div>
+            <p className="text-slate-300 text-base leading-loose">
+              مسئول سرویس و بازبین چه کسانی هستند؟ چه نتیجه‌ای بعد از دو هفته ما را قانع می‌کند که این روش را ادامه دهیم؟
+            </p>
           </motion.div>
         </motion.div>
       )}

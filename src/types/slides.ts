@@ -5,44 +5,38 @@ export interface SourceLink {
   url: string
 }
 
-export interface BulletPoint {
-  id: string
-  lead?: string
-  text: string
-  highlight?: string
-  sources: SourceLink[]
+export interface Point {
+  title: string
+  detail: string
 }
+
+export type MetricPlot =
+  | { kind: 'estimate' }
+  | { kind: 'share'; percent: number }
+  | { kind: 'range'; upper: number }
+  | { kind: 'index'; change: number; baseline: string; observed: string }
+
+export type Exhibit =
+  | { kind: 'metric'; value: string; label: string; plot: MetricPlot }
+  | { kind: 'pair'; items: { change: number; label: string; study: string; sample: string }[] }
+  | { kind: 'bars'; items: { label: string; percent: number }[] }
+  | { kind: 'record'; scene: 'invoice' | 'incident' | 'ownership' | 'scenarios' | 'pipeline' | 'decision' | 'pilot'; label: string; rows: Point[] }
 
 export interface SlideData {
   id: number
   actNumber: number
   actTitle: string
-  badge: string
-  title: string
-  subtitle: string
   accent: AccentTone
   durationMinutes: number
-  bullets: BulletPoint[]
+  title: string
+  focusPoint?: number
+  topic: string
+  takeaway: string
+  subtitle: string
+  evidence: string
+  exhibit: Exhibit
+  caption: string
+  points: Point[]
+  sources: SourceLink[]
   speakerNotes: string
-  keyTakeaway?: string
-  visualType:
-    | 'intro'
-    | 'offline-readiness'
-    | 'workflow-pipeline'
-    | 'vibe-coding'
-    | 'speed-illusion'
-    | 'maintainability-gap'
-    | 'production-disasters'
-    | 'ai-security'
-    | 'ai-native-teams'
-    | 'product-engineer'
-    | 'junior-squeeze'
-    | 'iran-market'
-    | 'iran-leaders'
-    | 'jevons-oring'
-    | 'agentic-cicd'
-    | 'maturity-funnel'
-    | 'workforce-split'
-    | 'roadmap-2027'
-    | 'action-plan'
 }

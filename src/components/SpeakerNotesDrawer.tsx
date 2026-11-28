@@ -1,5 +1,6 @@
 import { AnimatePresence, motion } from 'framer-motion'
 import { Pause, Play, RotateCcw, X } from 'lucide-react'
+import { PRESENTATION_META } from '../data/slidesData'
 import { SlideData } from '../types/slides'
 import { renderBidiText, toPersianDigits } from '../utils/formatText'
 
@@ -30,9 +31,9 @@ export function SpeakerNotesDrawer({
 }: SpeakerNotesDrawerProps) {
   const elapsedMinutes = elapsedSeconds / 60
   const timerColor =
-    elapsedMinutes > 40
+    elapsedMinutes > PRESENTATION_META.totalDurationMinutes
       ? 'text-rose-400'
-      : elapsedMinutes > 33
+      : elapsedMinutes > PRESENTATION_META.totalDurationMinutes - 5
         ? 'text-amber-300'
         : 'text-slate-200'
 
@@ -60,7 +61,7 @@ export function SpeakerNotesDrawer({
               <div className="flex items-center gap-1.5">
                 <span className={`font-code text-xs font-medium ml-1 ${timerColor}`}>
                   {formatTimer(elapsedSeconds)}
-                  <span className="text-slate-600"> / 38:00</span>
+                  <span className="text-slate-600"> / {PRESENTATION_META.totalDurationMinutes}:00</span>
                 </span>
 
                 <button

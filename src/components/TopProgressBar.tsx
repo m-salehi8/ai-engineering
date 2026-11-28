@@ -29,11 +29,11 @@ export function TopProgressBar({ slide, currentIndex, totalSlides }: TopProgress
       <div className="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 pt-2.5 pb-1 flex items-center justify-between gap-4">
         <div className="flex items-center gap-2.5 min-w-0">
           <span className={`w-2 h-2 rounded-full shrink-0 ${styles.dot}`} />
-          <span className="text-sm text-slate-300 truncate">{slide.actTitle}</span>
+          <span className="text-sm text-slate-300 truncate">پردهٔ {toPersianDigits(slide.actNumber)} / {slide.actTitle}</span>
         </div>
 
         <span className="text-sm text-slate-500 tabular-nums shrink-0">
-          <span className="text-slate-200 font-medium">{toPersianDigits(currentIndex + 1)}</span>
+          <span className="header-time">حدود {toPersianDigits(slide.durationMinutes)} دقیقه</span> <span className="text-slate-200 font-medium">{toPersianDigits(currentIndex + 1)}</span>
           <span className="mx-1">/</span>
           <span>{toPersianDigits(totalSlides)}</span>
         </span>

@@ -1,3 +1,5 @@
+> این سند طرح اولیهٔ ارائه است. متن نهایی، یادداشت سخنران و ارجاع آماری هر اسلاید در [نسخهٔ ارائه](dist/presentation.html) و [منبع قابل‌ویرایش](src/data/slidesData.ts) قرار دارند.
+
 # بسته جامع ساخت ارائه مهندسی نرم‌افزار و هوش مصنوعی (برای ارسال به ایجنت)
 # Comprehensive Presentation Prompt, Narrative Blueprint & Deep Research Dossier
 

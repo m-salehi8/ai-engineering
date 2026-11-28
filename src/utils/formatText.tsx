@@ -14,24 +14,7 @@ export function renderBidiText(text: string): React.ReactNode {
   return parts.map((part, index) => {
     if (!part) return null
     if (/^[A-Za-z$]/.test(part)) {
-      const isMono =
-        /[/_.:#$=<>]/.test(part) ||
-        /^(MCP|CI\/CD|SAST|SCA|BYOK|DNS|SQLi|OWASP|ARR|RCT|DRS|AWS|API|PR|DB|AI|LLM|Rust|Ollama|Aider|try\/catch|403|HBS)$/i.test(
-          part,
-        )
-      return (
-        <span
-          key={index}
-          dir="ltr"
-          className={
-            isMono
-              ? 'font-code text-[0.92em] text-slate-200 mx-0.5 inline-block'
-              : 'font-ltr font-medium text-slate-100 mx-0.5 inline-block'
-          }
-        >
-          {part}
-        </span>
-      )
+      return <bdi key={index} dir="ltr" className="latin-run">{part}</bdi>
     }
     return <React.Fragment key={index}>{part}</React.Fragment>
   })
